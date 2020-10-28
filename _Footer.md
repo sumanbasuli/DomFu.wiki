@@ -1,0 +1,1 @@
+&copy; Tropyl 2020
